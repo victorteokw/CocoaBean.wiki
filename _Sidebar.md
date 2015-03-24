@@ -6,5 +6,8 @@
 
 [How to take part in the development?](https://github.com/cheunghy/CocoaBean/wiki/How-to-take-part-in-the-development%3F)
 
-##### API Design
+##### API design
 [How to declare a view class?](https://github.com/cheunghy/CocoaBean/wiki/How-to-declare-a-view-class%3F)
+
+##### Development status
+[Feature requiring list](#)
