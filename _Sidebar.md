@@ -6,7 +6,7 @@
 
 [How to take part in the development?](https://github.com/cheunghy/CocoaBean/wiki/How-to-take-part-in-the-development%3F)
 
-[Setup development environment](#)
+[Setup development environment](https://github.com/cheunghy/CocoaBean/wiki/Setup-development-environment)
 
 ##### API design
 [How to declare a view class?](https://github.com/cheunghy/CocoaBean/wiki/How-to-declare-a-view-class%3F)
