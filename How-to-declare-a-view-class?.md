@@ -5,10 +5,10 @@ class MYAPP.ContactCellView extends CB.View
 
   constructor: () ->
     super()
-    @nameLabel = new CB.Label()
+    @nameLabel = new CB.LabelView()
     @nameLabel.font = "Avenir"
     @nameLabel.textColor = "black"
-    @emailLabel = new CB.Label()
+    @emailLabel = new CB.LabelView()
     @emailLabel.textColor = "gray"
     @avatarImageView = new CB.ImageView()
     this.addSubview(@nameLabel)
